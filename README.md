@@ -1,3 +1,5 @@
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![License](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)
+
 # Análise de Lotação Máxima - Aeroporto
 
 Este projeto apresenta uma solução em linguagem C para o desafio de monitoramento de capacidade de salas de espera, com foco em performance, robustez e boas práticas de Engenharia de Software.
