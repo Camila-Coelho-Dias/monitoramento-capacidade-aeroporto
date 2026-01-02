@@ -17,9 +17,9 @@ int comparar(const void *a, const void *b) {
     return (*(int*)a - *(int*)b);
 }
 
-// Modularização da lógica pura isolada do I/O
+// Modularização da lógica de negócio
 int calcular_lotacao_maxima(int n, int *entradas, int *saidas) {
-    // Ordenação necessária para o algoritmo
+    // Ordenação das listas de entradas e saídas
     qsort(entradas, n, sizeof(int), comparar);
     qsort(saidas, n, sizeof(int), comparar);
 
@@ -36,7 +36,7 @@ int calcular_lotacao_maxima(int n, int *entradas, int *saidas) {
             LOG("T=%d: Entrou. Sala: %d (Max: %d)\n", entradas[i], atuais, maximo);
             i++;
         } 
-        // Se entrada >= saida: Alguém sai (prioridade para liberar vaga)
+        // Se entrada >= saida: Alguém sai
         else {
             atuais--;
             LOG("T=%d: Saiu.   Sala: %d\n", saidas[j], atuais);
@@ -85,7 +85,7 @@ int main() {
     // Chamada da função da lógica de negócio
     int resultado = calcular_lotacao_maxima(n, entradas, saidas);
 
-    // Saída estrita conforme enunciado
+    // Saída do Resultado
     printf("%d\n", resultado);
 
     free(entradas);
