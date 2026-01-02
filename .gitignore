@@ -1,0 +1,10 @@
+# Ignorar executáveis (Windows)
+*.exe
+*.o
+
+# Ignorar pastas de IDE (VS Code)
+.vscode/
+
+# Ignorar arquivos do sistema
+.DS_Store
+Thumbs.db
